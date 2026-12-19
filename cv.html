@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambesha Kaphle</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        tbody tr:hover { background-color: white; }
+        button:hover { background-color: rebeccapurple; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="intro">
+        <div class="details">
+            <h1>Ambesha Kaphle</h1>
+            <p><i class= "email"></i> ambeshakaphle@gmail.com</p>
+            <p><i class="phone"></i> 9741660676</p>
+            <p><i class="location"></i> Kathmandu, Nepal</p>
+        </div>
+        <!-- Inline CSS -->
+        <img src="Ambesha Kaphle.jpg" alt="Photo of Ambesha Kaphle" style="border: 1px solid #d9cdee;">
+    </div>
+</header>
+
+<main>
+    <section>
+        <h2><i class="fa-solid fa-bullseye"></i> Career Objective</h2>
+        <p>Computer engineering student seeking an internship where I can apply my technical knowledge to real projects. 
+        I aim to grow into an engineer who builds reliable hardware and software solutions.</p>
+    </section>
+
+    <section>
+        <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>School/College</th>
+                    <th>Level</th>
+                    <th>Year</th>
+                    <th>Major</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>BBMS</td><td>SEE</td><td>2021</td><td>N/A</td></tr>
+                <tr><td>UGSS</td><td>+2</td><td>2023</td><td>Science</td></tr>
+                <tr><td>SEC</td><td>Bachelor</td><td>2024</td><td>BCT</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2><i class="fa-solid fa-gears"></i> Skills</h2>
+        <ol>
+        <li>C / C++</li>
+        <li>Python</li>
+        <li>HTML and CSS</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Instrumentation</li>
+        <li>Leadership</li>
+        <li>Event Organization</li>
+        <li>Documentation</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2><i class="fa-solid fa-diagram-project"></i> Projects / Experience</h2>
+        <dl>
+            <dt>MP3 Player</dt>
+            <dd>A portable MP3 player built around an ESP32 Supermini microcontroller
+                <em>Role: designed, wired and programmed it.</em></dd>
+            <dt>Calculator App</dt>
+            <dd>A calculator app for mobile, developed with Flutter
+                <em> Role: developer</em></dd>
+            <dt>LDR Project</dt>
+            <dd>A light-sensing circuit using an LDR (light dependent resistor), made for the Electronics Devices course.
+                 <em>Role: built and tested the circuit</em></dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2><i class="fa-solid fa-palette"></i> Hobbies &amp; Interests</h2>
+        <ul>
+            <li>Painting</li>
+            <li>Writing</li>
+            <li>Reading</li>
+            <li>Watching movies</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2><i class="fa-solid fa-language"></i> Languages</h2>
+        <ul>
+            <li>English</li>
+            <li>Nepali</li>
+            <li>Hindi</li>
+        </ul>
+    </section>
+
+   <section>
+    <h2>Response Form</h2>
+    <form action="submit.php" method="post">
+        <label>Name</label>
+        <input type="text" name="fullname">
+
+        <label>Email</label>
+        <input type="email" name="email">
+
+        <label>Phone Number</label>
+        <input type="text" name="phone">
+
+        <label>Message</label>
+        <textarea name="message"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,106 @@
+:root {
+    --primarycolor: rgb(42, 2, 71);
+    --text: black;
+    --bg: white;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--text);
+    background-color: var(--bg);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primarycolor);
+    color: white;
+    padding: 40px 20px;
+}
+
+.intro {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+header h1 { margin: 0 0 10px; font-size: 2.4rem; }
+header p { margin: 4px 0; }
+header i { font-style: normal; width: 22px; display: inline-block; color: #d9cdee; }
+.email::before  { content: "✉"; }
+.phone::before { content: "☎"; }
+.location::before { content: "⌂"; }
+
+.intro img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section { margin-top: 32px; }
+
+h2 {
+    font-size: 1.4rem;
+    color: var(--primarycolor);
+    border-bottom: 2px solid var(--primarycolor);
+    padding-bottom: 6px;
+}
+
+h2 i { margin-right: 8px; font-size: 1.1rem; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #d9cdee; }
+th { background-color: var(--primarycolor); color: white; font-weight: 600; }
+
+dt { font-weight: 600; margin-top: 12px; }
+dd { margin-left: 20px; }
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    padding: 20px;
+    border: 1px solid var(--primarycolor);
+}
+
+label { margin-top: 8px; font-weight: 600; font-size: 0.95rem; }
+
+input, textarea {
+    padding: 5px;
+    border: 1px solid #b9a6d6;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus { outline: 2px solid var(--primarycolor); }
+
+button {
+    margin-top: 14px;
+    padding: 8px;
+    background-color: var(--primarycolor);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .intro {
+        flex-direction: column;      
+        text-align: center;
+        gap: 20px;
+    }
+    .intro img { order: -1; }
+    header h1 { font-size: 1.9rem; }
+    th, td { padding: 6px; font-size: 0.9rem; }
+}
